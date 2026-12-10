@@ -36,8 +36,8 @@ Stop.
 
 ## Program :
  
-### DEVELOPED BY : Aishwarya S
-### REG NO : 212222100003
+### DEVELOPED BY : KALPANA M
+### REG NO : 212225240064
 ```
 using System.Collections;
 using System.Collections.Generic;
